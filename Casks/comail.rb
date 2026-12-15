@@ -1,6 +1,6 @@
 cask "comail" do
-  version "0.2.65"
-  sha256 "d027499ba887897e3e590fd81de16aa5f852bcec5687aeb8148f676d9346ca8b"
+  version "0.2.66"
+  sha256 "265221be1d71bae25ed33d99a0a5babd18a48f68ec66450b40f64219632729a2"
 
   url "https://github.com/NextOSP/comail/releases/download/v#{version}/Comail_#{version}_universal.dmg"
   name "Comail"
