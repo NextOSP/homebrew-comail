@@ -1,8 +1,9 @@
 cask "comail" do
-  version "0.2.67"
-  sha256 "f325178fb00ccf2920f455aa628dedd5c6a762489d7dc45ef8119280b3373772"
+  version "0.2.68"
+  sha256 "4814c38a0bc56ae1a1e6d71a2b45ad49af0c2e153056614d130b1b119ec498d9"
 
-  url "https://github.com/NextOSP/comail/releases/download/v#{version}/Comail_#{version}_universal.dmg"
+  url "https://github.com/NextOSP/comail/releases/download/v#{version}/Slim.Email_#{version}_universal.dmg"
+  name "Slim Email"
   name "Comail"
   desc "Keyboard-first desktop email client with a local mailbox"
   homepage "https://github.com/NextOSP/comail"
@@ -15,7 +16,7 @@ cask "comail" do
   auto_updates true
   depends_on :macos
 
-  app "Comail.app"
+  app "Slim Email.app"
 
   zap trash: [
     "~/Library/Application Support/com.deanoss.comail",
