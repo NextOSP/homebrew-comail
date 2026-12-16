@@ -1,6 +1,6 @@
 cask "comail" do
-  version "0.2.68"
-  sha256 "4814c38a0bc56ae1a1e6d71a2b45ad49af0c2e153056614d130b1b119ec498d9"
+  version "0.2.69"
+  sha256 "d81cd224232f89b56ca1289d75716fd307070c857cd84494e5aa90884b158aeb"
 
   url "https://github.com/NextOSP/comail/releases/download/v#{version}/Slim.Email_#{version}_universal.dmg"
   name "Slim Email"
