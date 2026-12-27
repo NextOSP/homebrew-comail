@@ -12,5 +12,5 @@ After a Comail release, set `version` and `sha256` in `Casks/comail.rb`:
 
 ```sh
 v=0.2.45
-curl -sL "https://github.com/NextOSP/comail/releases/download/v$v/Comail_${v}_universal.dmg" | shasum -a 256
+curl -sL "https://github.com/DeanOpen/slim-email/releases/download/v$v/Comail_${v}_universal.dmg" | shasum -a 256
 ```
