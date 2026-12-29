@@ -1,6 +1,6 @@
 cask "comail" do
-  version "0.2.75"
-  sha256 "e104294d059c5de1ad72b80dc64b25214032f92752786999b65efe12319a1d69"
+  version "0.2.77"
+  sha256 "710b2b273ce96d9931447871775e3772818ce4f28613f30b2c86c56383b6e3c7"
 
   url "https://github.com/DeanOpen/slim-email/releases/download/v#{version}/Slim.Email_#{version}_universal.dmg"
   name "Slim Email"
